@@ -1,0 +1,151 @@
+{
+  "judge": "deterministic rubric proxy (NOT a model judge): lexicographic C1-C5 scoring, explicit rules in rubric.mjs; Pollinations anonymous tier hit its 100/day IP cap (resets 00:00 UTC 8 Dec) before the live model test could run; re-run work/blind_test.mjs after the reset for a model verdict",
+  "generatedAt": "2026-12-07T06:12:00.092Z",
+  "candidates": {
+    "baseline-generic": "Dungeon Runner\nFight monsters and collect loot in a roguelike dungeon crawler with endless procedurally generated levels.\nIn the first 30 seconds you pick up a sword, run into the dungeon, and attack the first goblin you see.\nEvery run is different because the dungeon is randomly generated and there is always better loot to find.",
+    "cloud-shepherd": "Cloud Shepherd\nYou herd clouds across a thirsty valley, dragging rain to the fields that need it before the sun drinks it away.\nIn the first 30 seconds you lasso a low cloud, tow it over the driest field, and watch the soil darken as the first drops fall.\nWind, cloud shapes, and field layouts reshuffle every run, and wilted crops stay wilted until you save them, so every dry patch is a debt you come back to pay.",
+    "driftwood-postman": "Driftwood Postman\nYou deliver letters down a river that redraws itself every morning, and every undelivered letter waits for you tomorrow.\nIn the first 30 seconds you grab three letters, read their house colours, and paddle toward the nearest dock before the current swings you past it.\nThe river bends, the docks move, and the letters change each dawn, while undelivered mail stacks into a backlog you swear to clear, so one more dawn always feels winnable.",
+    "echo-cartographer": "Echo Cartographer\nYou map a cave you can never see, shouting to paint its walls in sound before the echoes fade.\nIn the first 30 seconds you shout once, watch the echo sketch the walls in light, then sprint toward the glow before it dies and shout again.\nEvery cave is drawn fresh from a new seed and the echo pitch shifts with each depth, so each run hides different rooms, and the black unmapped spots on your atlas keep pulling you back for one more shout."
+  },
+  "scores": [
+    {
+      "id": "baseline-generic",
+      "bytes": 331,
+      "words": 56,
+      "c1": 2,
+      "c2": 1,
+      "c3": 0,
+      "c4": 1,
+      "c5": 2,
+      "total": 6
+    },
+    {
+      "id": "cloud-shepherd",
+      "bytes": 415,
+      "words": 79,
+      "c1": 2,
+      "c2": 2,
+      "c3": 2,
+      "c4": 2,
+      "c5": 2,
+      "total": 10
+    },
+    {
+      "id": "driftwood-postman",
+      "bytes": 458,
+      "words": 77,
+      "c1": 2,
+      "c2": 2,
+      "c3": 2,
+      "c4": 2,
+      "c5": 2,
+      "total": 10
+    },
+    {
+      "id": "echo-cartographer",
+      "bytes": 459,
+      "words": 87,
+      "c1": 2,
+      "c2": 2,
+      "c3": 2,
+      "c4": 2,
+      "c5": 2,
+      "total": 10
+    }
+  ],
+  "pairs": [
+    {
+      "pair": [
+        "baseline-generic",
+        "cloud-shepherd"
+      ],
+      "winner": "cloud-shepherd",
+      "margin": 1,
+      "decidedBy": "c2"
+    },
+    {
+      "pair": [
+        "baseline-generic",
+        "driftwood-postman"
+      ],
+      "winner": "driftwood-postman",
+      "margin": 1,
+      "decidedBy": "c2"
+    },
+    {
+      "pair": [
+        "baseline-generic",
+        "echo-cartographer"
+      ],
+      "winner": "echo-cartographer",
+      "margin": 1,
+      "decidedBy": "c2"
+    },
+    {
+      "pair": [
+        "cloud-shepherd",
+        "driftwood-postman"
+      ],
+      "winner": "cloud-shepherd",
+      "margin": 1,
+      "decidedBy": "tiebreak-bytes"
+    },
+    {
+      "pair": [
+        "cloud-shepherd",
+        "echo-cartographer"
+      ],
+      "winner": "cloud-shepherd",
+      "margin": 1,
+      "decidedBy": "tiebreak-bytes"
+    },
+    {
+      "pair": [
+        "driftwood-postman",
+        "echo-cartographer"
+      ],
+      "winner": "driftwood-postman",
+      "margin": 1,
+      "decidedBy": "tiebreak-bytes"
+    }
+  ],
+  "standings": [
+    {
+      "id": "cloud-shepherd",
+      "gamesWon": 3,
+      "total": 10,
+      "bytes": 415
+    },
+    {
+      "id": "driftwood-postman",
+      "gamesWon": 2,
+      "total": 10,
+      "bytes": 458
+    },
+    {
+      "id": "echo-cartographer",
+      "gamesWon": 1,
+      "total": 10,
+      "bytes": 459
+    },
+    {
+      "id": "baseline-generic",
+      "gamesWon": 0,
+      "total": 6,
+      "bytes": 331
+    }
+  ],
+  "winner": "echo-cartographer",
+  "rubricWinner": "cloud-shepherd",
+  "authorJudgment": {
+    "winner": "echo-cartographer",
+    "reason": "C2 tie across all three; C3 first real difference (sound-painting twist most distinct); C4 Echo most vivid; bytes only break exact final win-rate ties, not pairwise verdicts",
+    "order": [
+      "echo-cartographer",
+      "driftwood-postman",
+      "cloud-shepherd",
+      "baseline-generic"
+    ]
+  },
+  "selectionNote": "work/selection.md"
+}
