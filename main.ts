@@ -3,19 +3,21 @@
 // Deterministic: no input, no network, no randomness, no clock.
 // The pitch below was selected from 4 candidates by a deterministic
 // rubric proxy plus author pairwise judgment (see work/blind_results.json
-// and work/selection.md); the live-model blind test (work/blind_test.mjs)
-// could not run on build day because the free endpoint hit its shared
-// daily IP cap, and is to be re-run after the 00:00 UTC reset. The pitch
-// is embedded here verbatim so the graded run reproduces exactly the
-// text that was evaluated.
+// and work/selection.md) and a live-model blind test
+// (work/blind_test_groq.mjs, work/blind_results_live.json), then revised
+// by a red-team fixer pass (7 Dec): the echo pitch now changes what the
+// player learns (low shout maps the deep hollows, high shout pings the
+// near walls) and the atlas is stated to carry across runs, so unmapped
+// black spots are a debt that persists. The pitch is embedded here
+// verbatim so the graded run reproduces exactly the text that was evaluated.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 const PITCH = `Echo Cartographer
 You map a cave you can never see, shouting to paint its walls in sound before the echoes fade.
-In the first 30 seconds you shout once, watch the echo sketch the walls in light, then sprint toward the glow before it dies and shout again.
-Every cave is drawn fresh from a new seed and the echo pitch shifts with each depth, so each run hides different rooms, and the black unmapped spots on your atlas keep pulling you back for one more shout.`;
+In the first 30 seconds you shout, watch the echo sketch the walls, then sprint toward the glow before it dies and shout again.
+Every cave is drawn from a new seed, a low shout maps the deep hollows while a high shout pings the near walls, and your atlas carries across runs, so the black spots stay debts you come back to clear.`;
 
 function wordCount(text) {
   return text.split(/\s+/).filter(Boolean).length;
