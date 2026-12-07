@@ -11,7 +11,7 @@
     "selection_reason": "Fixed Echo did not lose to Driftwood (tie) and tied Cloud; the two red-team defects are fixed in the text while the Echo identity is kept. Prior 4-way live blind test (work/blind_results_live.json, 2026-12-07T06:20Z) had Echo 2-1 with mean 0.683."
   },
   "checks_passed": "Local gate 4/4 after red-team fix: exactly 4 lines, 442 chars (1-800), 85 words (<=120), valid UTF-8, hook exactly one sentence, deterministic output (two runs byte-identical), runtime <1s (<60s budget). makefun check runs at submit by the coordinator (not run by the fixer).",
-  "commit": "162eb8bfc6c185e72e38628c17e6b1865ef6b954",
+  "commit": "e3371062bb06be564b7dcd52f741b023dc4673a1",
   "competition": "u-stephenc98-the-hundred-play-pitch-jam-03cea4bd",
   "cutoff_gap": "No dev-board score exists before submit (blind rounds: nothing is judged until the round runs). Position visible only after tonight's blind round (2026-12-07T16:34:46Z).",
   "dev_rank": "Rubric standings: Echo tied 10/10 with Driftwood Postman and Cloud Shepherd, selected on qualitative C3/C4; generic baseline 6/10, lost all 3 pairs. Field: 3,003 submissions; prize zone top 10 ($2 total).",
